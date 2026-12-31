@@ -1,0 +1,51 @@
+// The dialog both popups share: dimmed backdrop, panel, header and close button.
+// Each popup adds its own size, stacking and contents.
+.popup-container {
+  position: fixed;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  background-color: rgba(16, 21, 31, 0.46);
+  backdrop-filter: blur(3px);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.popup {
+  padding: 1rem;
+  background-color: var(--md-sys-color-surface-container-low);
+  border: 1px solid var(--md-sys-color-outline-variant);
+  border-radius: var(--md-sys-shape-corner-large);
+  box-shadow: var(--md-sys-elevation-3);
+}
+
+.popup-content {
+  position: relative;
+}
+
+.popup-header {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: 0.65rem;
+  border-bottom: 1px solid var(--md-sys-color-outline-variant);
+  padding-bottom: 0.75rem;
+  margin-bottom: 0.8rem;
+}
+
+.popup-close {
+  width: 36px;
+  height: 36px;
+  border: none;
+  border-radius: 999px;
+  background: var(--md-sys-color-surface-container);
+  color: var(--md-sys-color-on-surface-variant);
+  cursor: pointer;
+  font-size: 1.3rem;
+  line-height: 1;
+}
+
+.popup-body {
+  font-size: 0.93rem;
+}

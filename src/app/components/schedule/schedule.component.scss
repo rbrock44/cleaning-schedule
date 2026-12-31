@@ -102,10 +102,6 @@ select:focus-visible {
   width: 400%;
 }
 
-.schedule-container {
-  display: flex;
-}
-
 .schedule-container.desktop {
   display: flex;
   flex-direction: row;
@@ -221,10 +217,6 @@ select:focus-visible {
 
   .schedule-container.desktop {
     display: none;
-  }
-
-  .schedule-container.mobile {
-    display: flex;
   }
 
   .month-banner {
